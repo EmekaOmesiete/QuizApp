@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Quiz App</title>
+        <link rel="stylesheet" href="./quizdom.css">
+    </head>
+    <body>
+
+    <style>
+     
+    button.selected {
+           background-color: #2196f3;        
+           color: #fff;                     
+           border-color: #2196f3;            
+     }
+
+     #submit:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+    </style>
+     <div id="Quiz">
+        <h1>Quiz Master</h1>
+        <div id="question"></div>
+        <div id="options"></div>
+        <button id="submit">Submit</button>
+    </div>
+
+<script src="quizscript.js"></script>
+    </body>
+</html>
